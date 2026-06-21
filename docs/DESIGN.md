@@ -30,9 +30,9 @@ public/frames/demo/          30 desktop + 30 mobile WebP frames + poster
 
 ## Key decisions
 
-- **Starter, not a product.** All ClawArena copy, data layer, and routes removed. Two knobs to make it yours: `site.config.ts` and the brand tokens.
+- **Starter, not a product.** All source-project copy, data layer, and routes removed. Two knobs to make it yours: `site.config.ts` and the brand tokens.
 - **Neutral indigo palette.** Brand accents are `--brand` / `--brand-2` / `--brand-3` (indigo-500/400/300), kept distinct from shadcn's neutral `--accent` surface token to avoid collision. Mirrored in `site.config.ts`.
 - **Minimal sample frames.** A 30-frame Pillow-generated animated glow (≈370 KB total) ships so the template runs with zero downloads. Real footage goes through `video-to-frames.sh`.
 - **Sections kept:** navigation, hero (scrub + rotating BlurWord headline), about (3-card Build/Ship/Iterate), showcase (4 feature cards w/ status badges), agent-chapter (4-step scrub), cta (gradient), faq (accordion), footer.
 - **Dropped (brand-specific):** rankings, quest, beta-cta, models-marquee, step-stills-chapter, the `/games` `/quest` `/rankings` routes, and the `lib/api|types|sample-data` data layer + `rankings-table`.
-- **Renamed:** `games-section` → `showcase-section` (`ShowcaseSection`); `clawarena-footer` → `site-footer` (`SiteFooter`); `beta-cta-section` → `cta-section` (`CtaSection`).
+- **Renamed:** `games-section` → `showcase-section` (`ShowcaseSection`); `<source>-footer` → `site-footer` (`SiteFooter`); `beta-cta-section` → `cta-section` (`CtaSection`).
